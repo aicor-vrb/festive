@@ -1,0 +1,1250 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="environment">
+  <link name="world_root" />
+  <link name="environment/world_root" />
+  <joint name="world_root_to_environment/world_root" type="fixed">
+    <parent link="world_root" />
+    <child link="environment/world_root" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="pr2/odom_combined" />
+  <joint name="pr2/world_root_T_odom_combined" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="pr2/odom_combined" />
+    <origin xyz="-0.342 1.47 0.0" rpy="0.0 0.0 -1.570796" />
+  </joint>
+  <link name="terrace_floor">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/89425_z3i9_fsy-94df57a8/89425_z3i9_fsy.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="terrace_floor#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/89425_z3i9_fsy-94df57a8/89425_z3i9_fsy.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_terrace_floor" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="terrace_floor" />
+    <origin xyz="0.0 0.0 -0.02" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="cup">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/0dc5b091-9fab-41f4-a898-b1de3032e526-9e232cdb/cup.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="cup#0">
+        <color rgba="0.619608 0.521569 0.419608 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/0dc5b091-9fab-41f4-a898-b1de3032e526-9e232cdb/cup.obj" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_cup" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="cup" />
+    <origin xyz="-0.275 0.28 0.81075" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="teapot">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/7bc8f4f3-91f6-4f56-aa85-047ccad98fa8-9eefcb32/CastIronBlack.stl" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="teapot#0">
+        <color rgba="0.031373 0.031373 0.035294 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/7bc8f4f3-91f6-4f56-aa85-047ccad98fa8-9eefcb32/CastIronBlack.stl" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_teapot" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="teapot" />
+    <origin xyz="-0.462 0.3631 0.909" rpy="0.0 0.0 1.570796" />
+  </joint>
+  <link name="VotiveTall_3">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/7a681e7a-cdcc-40fe-a224-b43266192239-c9b9231b/VotiveTall_3.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="VotiveTall_3#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/7a681e7a-cdcc-40fe-a224-b43266192239-c9b9231b/VotiveTall_3.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_VotiveTall_3" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="VotiveTall_3" />
+    <origin xyz="0.326 0.05 0.8255" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="VotiveTall_2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/81fbda5f-9210-4999-be4e-2f7e37bf7895-1b9547f4/VotiveTall_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="VotiveTall_2#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/81fbda5f-9210-4999-be4e-2f7e37bf7895-1b9547f4/VotiveTall_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_VotiveTall_2" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="VotiveTall_2" />
+    <origin xyz="-0.165 0.03 0.8255" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="VotiveTall_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/e7a5fa79-87d0-4f2f-85cc-5f8cc8052494-32567f9b/VotiveTall_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="VotiveTall_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/e7a5fa79-87d0-4f2f-85cc-5f8cc8052494-32567f9b/VotiveTall_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_VotiveTall_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="VotiveTall_1" />
+    <origin xyz="-0.249 0.03 0.8255" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="VotiveShort_2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/313e79e7-c358-449e-af85-8d6e8eab0aca-492377d4/VotiveShort_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="VotiveShort_2#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/313e79e7-c358-449e-af85-8d6e8eab0aca-492377d4/VotiveShort_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_VotiveShort_2" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="VotiveShort_2" />
+    <origin xyz="0.251 0.0 0.808" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="VotiveShort_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/8fef11b3-9860-443b-929a-4aaa571e5180-3d2d2ff1/VotiveShort_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="VotiveShort_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/8fef11b3-9860-443b-929a-4aaa571e5180-3d2d2ff1/VotiveShort_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_VotiveShort_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="VotiveShort_1" />
+    <origin xyz="-0.679 0.0 0.808" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="TeaWarmer_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/677f6d1c-30d2-4e39-b3c7-8a2c4807a733-d347ed9f/TeaWarmer_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="TeaWarmer_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/677f6d1c-30d2-4e39-b3c7-8a2c4807a733-d347ed9f/TeaWarmer_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_TeaWarmer_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="TeaWarmer_1" />
+    <origin xyz="-0.462 0.25 0.8005" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="SpikyBallWhiteTip_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/4c00e0de-77c8-46d3-8cc0-e8c9fb718cd3-3b904f17/SpikyBallWhiteTip_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="SpikyBallWhiteTip_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/4c00e0de-77c8-46d3-8cc0-e8c9fb718cd3-3b904f17/SpikyBallWhiteTip_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_SpikyBallWhiteTip_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="SpikyBallWhiteTip_1" />
+    <origin xyz="-0.735 -0.11 0.7973" rpy="0.0 0.0 0.523598" />
+  </joint>
+  <link name="SpikyBallRed_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/9f06bade-91c7-449b-b322-c8a6c2b1bc8d-b9a09e48/SpikyBallRed_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="SpikyBallRed_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/9f06bade-91c7-449b-b322-c8a6c2b1bc8d-b9a09e48/SpikyBallRed_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_SpikyBallRed_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="SpikyBallRed_1" />
+    <origin xyz="-0.327 -0.05 0.7973" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="SpikyBallNavy_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/89759e6b-8f5c-4ca5-9b70-d6efb39f2091-81c2c31b/SpikyBallNavy_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="SpikyBallNavy_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/89759e6b-8f5c-4ca5-9b70-d6efb39f2091-81c2c31b/SpikyBallNavy_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_SpikyBallNavy_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="SpikyBallNavy_1" />
+    <origin xyz="-0.288 -0.1 0.7973" rpy="0.0 0.0 0.785391" />
+  </joint>
+  <link name="SpikyBallBlack_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/958eed99-534c-46dc-b7e7-5b02036eb7f0-62363133/SpikyBallBlack_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="SpikyBallBlack_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/958eed99-534c-46dc-b7e7-5b02036eb7f0-62363133/SpikyBallBlack_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_SpikyBallBlack_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="SpikyBallBlack_1" />
+    <origin xyz="-0.787 -0.02 0.7973" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="PineCone_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/a9697616-5f08-4279-96bb-336f7d605fba-0ae9145a/PineCone_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="PineCone_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/a9697616-5f08-4279-96bb-336f7d605fba-0ae9145a/PineCone_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_PineCone_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="PineCone_1" />
+    <origin xyz="1.188 -0.06 0.80093" rpy="0.0 0.0 0.349069" />
+  </joint>
+  <link name="Pastry_2_9">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/305978a9-4254-478f-8bd1-a26e719aaf31-5ffcdd56/Pastry_2_9.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_2_9#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/305978a9-4254-478f-8bd1-a26e719aaf31-5ffcdd56/Pastry_2_9.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_2_9" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_2_9" />
+    <origin xyz="0.10778 0.04433 0.82195" rpy="0.0 0.0 -1.11701" />
+  </joint>
+  <link name="Pastry_2_8">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/0f968d00-f860-4215-8d11-b6ee6ea92e3f-73f350d5/Pastry_2_8.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_2_8#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/0f968d00-f860-4215-8d11-b6ee6ea92e3f-73f350d5/Pastry_2_8.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_2_8" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_2_8" />
+    <origin xyz="0.13822 0.07567 0.82195" rpy="0.0 0.0 -1.762774" />
+  </joint>
+  <link name="Pastry_2_7">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/08b6c103-d2f6-46ae-9dcb-bd9042598668-ae2a5fe3/Pastry_2_7.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_2_7#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/08b6c103-d2f6-46ae-9dcb-bd9042598668-ae2a5fe3/Pastry_2_7.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_2_7" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_2_7" />
+    <origin xyz="0.15157 0.03353 0.7925" rpy="0.0 0.0 -2.40855" />
+  </joint>
+  <link name="Pastry_2_6">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/ed841fc4-2adb-4a5b-a485-eabcc6dfc941-3bc22bed/Pastry_2_6.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_2_6#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/ed841fc4-2adb-4a5b-a485-eabcc6dfc941-3bc22bed/Pastry_2_6.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_2_6" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_2_6" />
+    <origin xyz="0.11436 0.02202 0.7925" rpy="0.0 0.0 -3.054325" />
+  </joint>
+  <link name="Pastry_2_5">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/e0398755-3b84-431d-8599-826b549c4042-5346682e/Pastry_2_5.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_2_5#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/e0398755-3b84-431d-8599-826b549c4042-5346682e/Pastry_2_5.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_2_5" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_2_5" />
+    <origin xyz="0.08579 0.04849 0.7925" rpy="0.0 0.0 2.583081" />
+  </joint>
+  <link name="Pastry_2_4">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/460a02c8-f9f4-44d8-9668-c0f32adf23c6-ac2ede0e/Pastry_2_4.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_2_4#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/460a02c8-f9f4-44d8-9668-c0f32adf23c6-ac2ede0e/Pastry_2_4.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_2_4" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_2_4" />
+    <origin xyz="0.09443 0.08647 0.7925" rpy="0.0 0.0 1.937314" />
+  </joint>
+  <link name="Pastry_2_3">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/1632bf33-f5b7-42e8-a7e5-c53c22fddcb8-99b36bea/Pastry_2_3.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_2_3#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/1632bf33-f5b7-42e8-a7e5-c53c22fddcb8-99b36bea/Pastry_2_3.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_2_3" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_2_3" />
+    <origin xyz="0.13164 0.09798 0.7925" rpy="0.0 0.0 1.29153" />
+  </joint>
+  <link name="Pastry_2_2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/3fe72687-7479-4ff2-ab79-21ebcd041ced-8b751b92/Pastry_2_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_2_2#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/3fe72687-7479-4ff2-ab79-21ebcd041ced-8b751b92/Pastry_2_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_2_2" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_2_2" />
+    <origin xyz="0.16021 0.07151 0.7925" rpy="0.0 0.0 0.645765" />
+  </joint>
+  <link name="Pastry_2_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/acd5ea9f-6720-4917-89f1-2a44dc86226e-70ad97d3/Pastry_2_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_2_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/acd5ea9f-6720-4917-89f1-2a44dc86226e-70ad97d3/Pastry_2_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_2_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_2_1" />
+    <origin xyz="0.123 0.06 0.7895" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Pastry_1_9">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/949002fd-13ed-4f4f-a85b-65afb7324169-8f9661cf/Pastry_1_9.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_1_9#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/949002fd-13ed-4f4f-a85b-65afb7324169-8f9661cf/Pastry_1_9.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_1_9" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_1_9" />
+    <origin xyz="-0.05722 -0.04567 0.82195" rpy="0.0 0.0 -1.11701" />
+  </joint>
+  <link name="Pastry_1_8">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/6613668c-0721-4c72-b162-3754a11a06d8-e80dde3d/Pastry_1_8.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_1_8#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/6613668c-0721-4c72-b162-3754a11a06d8-e80dde3d/Pastry_1_8.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_1_8" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_1_8" />
+    <origin xyz="-0.02678 -0.01433 0.82195" rpy="0.0 0.0 -1.762774" />
+  </joint>
+  <link name="Pastry_1_7">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/d71b3848-f57b-4178-a355-af58175e8cab-ff6fbd31/Pastry_1_7.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_1_7#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/d71b3848-f57b-4178-a355-af58175e8cab-ff6fbd31/Pastry_1_7.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_1_7" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_1_7" />
+    <origin xyz="-0.01343 -0.05647 0.7925" rpy="0.0 0.0 -2.40855" />
+  </joint>
+  <link name="Pastry_1_6">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/c3b082c4-d845-4dfe-9615-c41e052a60f2-d18e0ab2/Pastry_1_6.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_1_6#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/c3b082c4-d845-4dfe-9615-c41e052a60f2-d18e0ab2/Pastry_1_6.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_1_6" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_1_6" />
+    <origin xyz="-0.05064 -0.06798 0.7925" rpy="0.0 0.0 -3.054325" />
+  </joint>
+  <link name="Pastry_1_5">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/848e9e4e-ea5e-437e-ae78-99343e1f3e84-71a07966/Pastry_1_5.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_1_5#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/848e9e4e-ea5e-437e-ae78-99343e1f3e84-71a07966/Pastry_1_5.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_1_5" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_1_5" />
+    <origin xyz="-0.07921 -0.04151 0.7925" rpy="0.0 0.0 2.583081" />
+  </joint>
+  <link name="Pastry_1_4">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/784678c1-d10d-4e11-9db5-45fd315237b1-a363d3db/Pastry_1_4.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_1_4#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/784678c1-d10d-4e11-9db5-45fd315237b1-a363d3db/Pastry_1_4.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_1_4" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_1_4" />
+    <origin xyz="-0.07057 -0.00353 0.7925" rpy="0.0 0.0 1.937314" />
+  </joint>
+  <link name="Pastry_1_3">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/bf6ec376-2286-4a36-9508-cd7f63cde04c-93303c07/Pastry_1_3.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_1_3#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/bf6ec376-2286-4a36-9508-cd7f63cde04c-93303c07/Pastry_1_3.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_1_3" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_1_3" />
+    <origin xyz="-0.03336 0.00798 0.7925" rpy="0.0 0.0 1.29153" />
+  </joint>
+  <link name="Pastry_1_2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/153d72a8-cea3-479c-b3cb-5f53917fbe85-039107d4/Pastry_1_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_1_2#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/153d72a8-cea3-479c-b3cb-5f53917fbe85-039107d4/Pastry_1_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_1_2" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_1_2" />
+    <origin xyz="-0.00479 -0.01849 0.7925" rpy="0.0 0.0 0.645765" />
+  </joint>
+  <link name="Pastry_1_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/785a1c55-b2be-44d5-8509-be3a07921afc-1f3d05fa/Pastry_1_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Pastry_1_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/785a1c55-b2be-44d5-8509-be3a07921afc-1f3d05fa/Pastry_1_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_Pastry_1_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="Pastry_1_1" />
+    <origin xyz="-0.042 -0.03 0.7895" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="MugRed_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/3d031093-a6bc-4697-b319-deed9fc058c8-b535de3e/MugRed_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="MugRed_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/3d031093-a6bc-4697-b319-deed9fc058c8-b535de3e/MugRed_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_MugRed_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="MugRed_1" />
+    <origin xyz="0.471 -0.11 0.80525" rpy="0.0 0.0 -2.792524" />
+  </joint>
+  <link name="FeuerzangenbowlePot_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/52691d7f-7056-4ae9-a857-2c173aab55c2-1ade6791/FeuerzangenbowlePot_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="FeuerzangenbowlePot_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/52691d7f-7056-4ae9-a857-2c173aab55c2-1ade6791/FeuerzangenbowlePot_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_FeuerzangenbowlePot_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="FeuerzangenbowlePot_1" />
+    <origin xyz="0.696 0.03 0.871" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="CupRed_5">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/e7916087-c17d-4dc9-a920-98a423db06f5-3dac6bfb/CupRed_5.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="CupRed_5#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/e7916087-c17d-4dc9-a920-98a423db06f5-3dac6bfb/CupRed_5.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_CupRed_5" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="CupRed_5" />
+    <origin xyz="0.171 0.27 0.81025" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="CupRed_4">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/68922113-60d3-4acb-811b-905b14b6bb4e-572df8b6/CupRed_4.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="CupRed_4#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/68922113-60d3-4acb-811b-905b14b6bb4e-572df8b6/CupRed_4.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_CupRed_4" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="CupRed_4" />
+    <origin xyz="-0.032 0.27 0.81025" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="CupRed_2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/78303a72-cb42-494f-b18d-0a96ba7f5d6e-cf352a87/CupRed_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="CupRed_2#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/78303a72-cb42-494f-b18d-0a96ba7f5d6e-cf352a87/CupRed_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_CupRed_2" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="CupRed_2" />
+    <origin xyz="-0.635 0.27 0.81025" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="CupRed_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/4fa51e76-9884-4138-a8cd-c06803e905f5-44bc5431/CupRed_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="CupRed_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/4fa51e76-9884-4138-a8cd-c06803e905f5-44bc5431/CupRed_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_CupRed_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="CupRed_1" />
+    <origin xyz="-0.987 0.27 0.81025" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="BowlBrown_2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/8de573f9-6165-41ae-bf26-3c13404ac8a6-205c0720/BowlBrown_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="BowlBrown_2#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/8de573f9-6165-41ae-bf26-3c13404ac8a6-205c0720/BowlBrown_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_BowlBrown_2" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="BowlBrown_2" />
+    <origin xyz="0.123 0.06 0.7905" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="BowlBrown_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/feb32dee-edcb-4ed6-8b1d-a8ad485894c5-2457f757/BowlBrown_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="BowlBrown_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/feb32dee-edcb-4ed6-8b1d-a8ad485894c5-2457f757/BowlBrown_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_BowlBrown_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="BowlBrown_1" />
+    <origin xyz="-0.042 -0.03 0.7905" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="BaubleNavy_5">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/69885235-3127-4814-bf7e-72b2de11fd1e-7ece46ec/BaubleNavy_5.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="BaubleNavy_5#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/69885235-3127-4814-bf7e-72b2de11fd1e-7ece46ec/BaubleNavy_5.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_BaubleNavy_5" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="BaubleNavy_5" />
+    <origin xyz="-0.46821 -0.00768 0.80165" rpy="1.431172 -0.0 0.349057" />
+  </joint>
+  <link name="BaubleNavy_4">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/ec505a61-f0e7-4e0a-bbac-30224b8a2884-edadfdce/BaubleNavy_4.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="BaubleNavy_4#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/ec505a61-f0e7-4e0a-bbac-30224b8a2884-edadfdce/BaubleNavy_4.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_BaubleNavy_4" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="BaubleNavy_4" />
+    <origin xyz="-0.51579 -0.06232 0.80165" rpy="1.431172 -0.0 -2.792536" />
+  </joint>
+  <link name="BaubleNavy_3">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/c87f9f69-0430-4b75-9afe-a9671f49020f-fcf69bf4/BaubleNavy_3.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="BaubleNavy_3#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/c87f9f69-0430-4b75-9afe-a9671f49020f-fcf69bf4/BaubleNavy_3.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_BaubleNavy_3" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="BaubleNavy_3" />
+    <origin xyz="-0.59925 -0.13626 0.80165" rpy="1.431166 1.3e-05 -0.698135" />
+  </joint>
+  <link name="BaubleNavy_2">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/5b3e2b48-9269-4715-ad25-44f3626efacb-e2866e41/BaubleNavy_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="BaubleNavy_2#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/5b3e2b48-9269-4715-ad25-44f3626efacb-e2866e41/BaubleNavy_2.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_BaubleNavy_2" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="BaubleNavy_2" />
+    <origin xyz="-0.64632 -0.15721 0.80165" rpy="1.431172 -4e-06 1.919863" />
+  </joint>
+  <link name="BaubleNavy_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/e2500ce6-0694-4e55-8644-33c100c741ad-85dba0f8/BaubleNavy_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="BaubleNavy_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/e2500ce6-0694-4e55-8644-33c100c741ad-85dba0f8/BaubleNavy_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_BaubleNavy_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="BaubleNavy_1" />
+    <origin xyz="-0.75411 0.06789 0.80165" rpy="1.431171 -1e-05 1.308994" />
+  </joint>
+  <link name="BaubleIceBlue_1">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/2abd9fbe-9f28-4c7f-91e1-542a5b32d33e-d9fa9a3e/BaubleIceBlue_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="BaubleIceBlue_1#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/2abd9fbe-9f28-4c7f-91e1-542a5b32d33e-d9fa9a3e/BaubleIceBlue_1.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="world_root_T_BaubleIceBlue_1" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="BaubleIceBlue_1" />
+    <origin xyz="-0.42191 -0.09292 0.80165" rpy="1.431169 -4e-06 2.617996" />
+  </joint>
+  <link name="environment/map" />
+  <joint name="environment/world_root_to_map" type="fixed">
+    <parent link="environment/world_root" />
+    <child link="environment/map" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/World" />
+  <joint name="environment/map_T_World" type="fixed">
+    <parent link="environment/map" />
+    <child link="environment/World" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/Environment__AICOR_VRB">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1-ce38d12d/Environment__AICOR_VRB.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="environment/Environment__AICOR_VRB#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="environment/festive_table/Environment__AICOR_VRB__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Environment__AICOR_VRB" />
+    <origin xyz="-33.0 86.0 0.0" rpy="0.0 0.0 0.329755" />
+  </joint>
+  <link name="environment/Environment__BremenOldTown">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1-ce38d12d/Environment__BremenOldTown.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="environment/Environment__BremenOldTown#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="environment/festive_table/Environment__BremenOldTown__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Environment__BremenOldTown" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/Environment__Landmarks__Rathaus">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1-ce38d12d/Environment__Landmarks__Rathaus.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="environment/Environment__Landmarks__Rathaus#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="environment/festive_table/Environment__Landmarks__Rathaus__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Environment__Landmarks__Rathaus" />
+    <origin xyz="85.0 190.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/Environment__Landmarks__Roland">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1-ce38d12d/Environment__Landmarks__Roland.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="environment/Environment__Landmarks__Roland#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="environment/festive_table/Environment__Landmarks__Roland__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Environment__Landmarks__Roland" />
+    <origin xyz="127.998648 167.934435 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/Environment__Landmarks__Schuetting">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1-ce38d12d/Environment__Landmarks__Schuetting.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="environment/Environment__Landmarks__Schuetting#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="environment/festive_table/Environment__Landmarks__Schuetting__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Environment__Landmarks__Schuetting" />
+    <origin xyz="152.0 185.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/Environment__Table">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1-ce38d12d/Environment__Table.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="environment/Environment__Table#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.7375" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="3.0 0.8 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-1.25 -0.28 0.3275" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.075 0.075 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-1.25 0.28 0.3275" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.075 0.075 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-1.25 0.0 0.035" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.08 0.7 0.07" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-1.25 0.0 0.685" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.08 0.72 0.06" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.25 -0.28 0.3275" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.075 0.075 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.25 0.28 0.3275" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.075 0.075 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.25 0.0 0.035" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.08 0.7 0.07" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.25 0.0 0.685" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.08 0.72 0.06" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0 0.0 0.3" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="2.5 0.05 0.09" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="environment/festive_table/Environment__Table__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Environment__Table" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/Environment__Terrace">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1-ce38d12d/Environment__Terrace.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="environment/Environment__Terrace#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="environment/festive_table/Environment__Terrace__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Environment__Terrace" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/Environment__TownMusicians">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1-ce38d12d/Environment__TownMusicians.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="environment/Environment__TownMusicians#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="environment/festive_table/Environment__TownMusicians__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Environment__TownMusicians" />
+    <origin xyz="5.6 6.2 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/Environment__VRB_Pontoon">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1-ce38d12d/Environment__VRB_Pontoon.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="environment/Environment__VRB_Pontoon#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="environment/festive_table/Environment__VRB_Pontoon__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Environment__VRB_Pontoon" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="environment/Looks" />
+  <joint name="environment/festive_table/Looks__attachment" type="fixed">
+    <parent link="environment/World" />
+    <child link="environment/Looks" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+</robot>

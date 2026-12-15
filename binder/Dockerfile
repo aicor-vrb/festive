@@ -1,0 +1,25 @@
+# The recorded Feuerzangenbowle demo in the cramera viewer, for BinderHub
+# (https://binder.intel4coro.de). Only the viewer is installed: the scene is a finished
+# recording, so neither CRAM nor ROS packages are needed. Jupyter's server proxy serves
+# the viewer at /cramera/, which is also the page the server opens by default.
+FROM intel4coro/jupyter-ros2:jazzy-py3.12
+
+ARG CRAMERA_REPOSITORY=https://github.com/AICOR-Solutions/cramera.git
+ARG CRAMERA_REF=a54e309c4a3029409d7efe6ae893e3860ac0ee57
+
+USER root
+RUN git init -q /opt/cramera \
+    && cd /opt/cramera \
+    && git fetch -q --depth 1 "${CRAMERA_REPOSITORY}" "${CRAMERA_REF}" \
+    && git checkout -q FETCH_HEAD \
+    && python3 -m pip install --no-cache-dir \
+        /opt/cramera/packages/protocol /opt/cramera/packages/viewer \
+        jupyter-server-proxy
+
+# the recording's trajectory is kept gzipped in the repository (GitHub's 100 MB file limit)
+COPY scenes /opt/festive/scenes
+RUN gunzip /opt/festive/scenes/festive_punch/trajectory.json.gz
+COPY binder/jupyter_server_proxy.json /opt/conda/etc/jupyter/jupyter_server_config.json
+
+USER ${NB_USER}
+WORKDIR ${HOME}

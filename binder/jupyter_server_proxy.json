@@ -1,0 +1,22 @@
+{
+  "ServerApp": {
+    "default_url": "/cramera/?scene=festive_punch&fullscreen"
+  },
+  "LabApp": {
+    "default_url": "/cramera/?scene=festive_punch&fullscreen"
+  },
+  "ServerProxy": {
+    "servers": {
+      "cramera": {
+        "command": [
+          "cramera", "--host", "127.0.0.1", "--port", "{port}", "--no-browser", "--keep-running",
+          "--scenes", "/opt/festive/scenes",
+          "--public-origin", "https://jupyter.intel4coro.de"
+        ],
+        "timeout": 120,
+        "absolute_url": false,
+        "launcher_entry": {"title": "CRAMERA"}
+      }
+    }
+  }
+}

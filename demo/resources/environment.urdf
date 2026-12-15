@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="environment">
+  <link name="world_root" />
+  <link name="map" />
+  <joint name="world_root_to_map" type="fixed">
+    <parent link="world_root" />
+    <child link="map" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="World" />
+  <joint name="map_T_World" type="fixed">
+    <parent link="map" />
+    <child link="World" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Looks" />
+  <joint name="festive_table/Looks__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Looks" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Environment__VRB_Pontoon">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1/Environment__VRB_Pontoon.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Environment__VRB_Pontoon#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="festive_table/Environment__VRB_Pontoon__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Environment__VRB_Pontoon" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Environment__TownMusicians">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1/Environment__TownMusicians.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Environment__TownMusicians#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="festive_table/Environment__TownMusicians__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Environment__TownMusicians" />
+    <origin xyz="5.6 6.2 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Environment__Terrace">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1/Environment__Terrace.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Environment__Terrace#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="festive_table/Environment__Terrace__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Environment__Terrace" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Environment__Table">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1/Environment__Table.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Environment__Table#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.7375" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="3.0 0.8 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-1.25 -0.28 0.3275" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.075 0.075 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-1.25 0.28 0.3275" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.075 0.075 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-1.25 0.0 0.035" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.08 0.7 0.07" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-1.25 0.0 0.685" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.08 0.72 0.06" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.25 -0.28 0.3275" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.075 0.075 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.25 0.28 0.3275" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.075 0.075 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.25 0.0 0.035" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.08 0.7 0.07" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.25 0.0 0.685" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.08 0.72 0.06" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0 0.0 0.3" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="2.5 0.05 0.09" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="festive_table/Environment__Table__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Environment__Table" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Environment__Landmarks__Schuetting">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1/Environment__Landmarks__Schuetting.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Environment__Landmarks__Schuetting#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="festive_table/Environment__Landmarks__Schuetting__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Environment__Landmarks__Schuetting" />
+    <origin xyz="152.0 185.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Environment__Landmarks__Roland">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1/Environment__Landmarks__Roland.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Environment__Landmarks__Roland#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="festive_table/Environment__Landmarks__Roland__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Environment__Landmarks__Roland" />
+    <origin xyz="127.998648 167.934435 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Environment__Landmarks__Rathaus">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1/Environment__Landmarks__Rathaus.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Environment__Landmarks__Rathaus#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="festive_table/Environment__Landmarks__Rathaus__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Environment__Landmarks__Rathaus" />
+    <origin xyz="85.0 190.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Environment__BremenOldTown">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1/Environment__BremenOldTown.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Environment__BremenOldTown#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="festive_table/Environment__BremenOldTown__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Environment__BremenOldTown" />
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+  </joint>
+  <link name="Environment__AICOR_VRB">
+    <visual>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <mesh filename="meshes/recording/meshes-e8d5c9a1/Environment__AICOR_VRB.glb" scale="1.0 1.0 1.0" />
+      </geometry>
+      <material name="Environment__AICOR_VRB#0">
+        <color rgba="1.0 1.0 1.0 1.0" />
+      </material>
+    </visual>
+  </link>
+  <joint name="festive_table/Environment__AICOR_VRB__attachment" type="fixed">
+    <parent link="World" />
+    <child link="Environment__AICOR_VRB" />
+    <origin xyz="-33.0 86.0 0.0" rpy="0.0 0.0 0.329755" />
+  </joint>
+
+</robot>

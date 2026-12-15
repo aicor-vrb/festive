@@ -16,6 +16,10 @@ RUN git init -q /opt/cramera \
     && sed -i 's/setFolded(this.#elements.document.defaultView.matchMedia(NARROW_SCREEN).matches || this.#panelsNamed)/setFolded(true)/' \
         packages/viewer/src/cramera/web/app/application.js \
     && grep -q 'setFolded(true)' packages/viewer/src/cramera/web/app/application.js \
+    # and plays at twice the speed until someone picks another in the speed menu
+    && sed -i "s/this.#speed.value = '1';/this.#speed.value = '2';/" \
+        packages/viewer/src/cramera/web/playback/timeline-view.js \
+    && grep -q "this.#speed.value = '2';" packages/viewer/src/cramera/web/playback/timeline-view.js \
     && python3 -m pip install --no-cache-dir \
         /opt/cramera/packages/protocol /opt/cramera/packages/viewer \
         jupyter-server-proxy

@@ -12,6 +12,10 @@ RUN git init -q /opt/cramera \
     && cd /opt/cramera \
     && git fetch -q --depth 1 "${CRAMERA_REPOSITORY}" "${CRAMERA_REF}" \
     && git checkout -q FETCH_HEAD \
+    # the Layers overlay starts folded on every screen here, so the recording shows alone
+    && sed -i 's/setFolded(this.#elements.document.defaultView.matchMedia(NARROW_SCREEN).matches || this.#panelsNamed)/setFolded(true)/' \
+        packages/viewer/src/cramera/web/app/application.js \
+    && grep -q 'setFolded(true)' packages/viewer/src/cramera/web/app/application.js \
     && python3 -m pip install --no-cache-dir \
         /opt/cramera/packages/protocol /opt/cramera/packages/viewer \
         jupyter-server-proxy

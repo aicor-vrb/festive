@@ -6,7 +6,7 @@ recording in the [cramera](https://github.com/AICOR-Solutions/cramera) viewer.
 ## Open it
 
 ```
-https://binder.intel4coro.de/v2/gh/code-iai/festive/main?urlpath=cramera/%3Fscene%3Dfestive_punch%26fullscreen
+https://binder.intel4coro.de/v2/gh/aicor-vrb/festive/main?urlpath=cramera/%3Fscene%3Dfestive_punch%26fullscreen
 ```
 
 The first launch builds the image and takes a few minutes; later ones start in about a
